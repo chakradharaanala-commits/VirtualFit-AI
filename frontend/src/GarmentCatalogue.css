@@ -1,0 +1,98 @@
+.catalogue-section {
+  padding: 80px 8%;
+  background: #f8f7f5;
+  text-align: center;
+}
+
+.catalogue-heading {
+  margin-bottom: 45px;
+}
+
+.catalogue-heading > p {
+  color: #a46b45;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.catalogue-heading h2 {
+  font-size: 36px;
+  color: #252525;
+  margin: 12px 0;
+}
+
+.catalogue-heading span {
+  color: #777;
+  font-size: 16px;
+}
+
+.garment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.garment-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.garment-card:hover {
+  transform: translateY(-7px);
+}
+
+.garment-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: contain;
+  background: #f1f1f1;
+  padding: 10px;
+}
+
+.garment-info {
+  padding: 20px;
+}
+
+.garment-info h3 {
+  color: #222;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.garment-info p {
+  color: #888;
+  margin-bottom: 18px;
+}
+
+.garment-info button {
+  background: #252525;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.garment-info button:hover {
+  background: #a46b45;
+}
+
+@media (max-width: 900px) {
+  .garment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .garment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalogue-heading h2 {
+    font-size: 28px;
+  }
+}

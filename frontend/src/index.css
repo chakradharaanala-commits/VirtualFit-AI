@@ -1,0 +1,86 @@
+
+/* VirtualFit AI - Global Styles */
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #25211f;
+  background: #faf8f5;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: light;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+
+  font-family: 'DM Sans', sans-serif;
+  background: #faf8f5;
+  color: #25211f;
+}
+
+/* React Root */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+  color: #25211f;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+p {
+  margin: 0;
+}
+
+/* Links */
+a {
+  color: inherit;
+}
+
+/* Buttons */
+button {
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Images and Videos */
+img,
+video {
+  max-width: 100%;
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+  body {
+    min-width: 320px;
+  }
+}

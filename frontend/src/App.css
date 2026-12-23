@@ -1,0 +1,291 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #faf8f5;
+  color: #25211f;
+}
+
+/* Main App */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navigation Bar */
+.navbar {
+  min-height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 700;
+  color: #25211f;
+}
+
+.logo span {
+  color: #b47754;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #393330;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #a66e4e;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  padding: 75px 8%;
+  background: #f1e9e2;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-subtitle {
+  color: #a66e4e;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 55px;
+  line-height: 1.2;
+  color: #25211f;
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  color: #716761;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  background: #a66e4e;
+  color: white;
+  text-decoration: none;
+  padding: 15px 28px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #82543e;
+}
+
+/* Selected Product Section */
+.selected-product-section {
+  padding: 50px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.selected-product-section > p:first-child {
+  color: #a66e4e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.selected-product-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  margin-top: 12px;
+  color: #25211f;
+}
+
+.selected-product-section p {
+  color: #716761;
+  margin-top: 10px;
+}
+
+.selected-product-section img {
+  display: block;
+  width: min(100%, 360px);
+  max-height: 480px;
+  object-fit: contain;
+  margin: 20px auto;
+  border-radius: 12px;
+}
+
+/* Camera Section */
+#camera {
+  width: 100%;
+  scroll-margin-top: 20px;
+}
+
+/* About Section */
+.about-section {
+  background: #f1e9e2;
+  text-align: center;
+  padding: 80px 15%;
+}
+
+.about-section > p {
+  color: #a66e4e;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.about-section span {
+  display: block;
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.9;
+  color: #716761;
+  font-size: 15px;
+}
+
+/* Footer */
+.footer {
+  background: #25211f;
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.footer h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #c5b9b0;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    min-height: 75px;
+    padding: 15px 20px;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero-section {
+    min-height: 430px;
+    padding: 55px 25px;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .about-section {
+    padding: 60px 25px;
+  }
+
+  .about-section h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-subtitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .camera-container {
+    height: 300px;
+  }
+
+  .camera-section {
+    padding: 55px 20px;
+  }
+
+  .camera-heading h2 {
+    font-size: 29px;
+  }
+
+  .selected-product-section h2 {
+    font-size: 25px;
+  }
+}

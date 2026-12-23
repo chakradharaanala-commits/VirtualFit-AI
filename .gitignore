@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Uploads and generated images
+uploads/
+*.png
+*.jpg
+*.jpeg
+
+# AI model checkpoints
+models/
+*.pt
+*.pth
+*.onnx
+*.task
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+!frontend/public/models/pose_landmarker_lite.task
